@@ -205,3 +205,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Antigravity IDE
+#  Antigravity is an AI-powered IDE. The .gemini directory contains local state,
+#  conversation history, and IDE-specific artifacts.
+.gemini/
