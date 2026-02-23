@@ -210,3 +210,6 @@ __marimo__/
 #  Antigravity is an AI-powered IDE. The .gemini directory contains local state,
 #  conversation history, and IDE-specific artifacts.
 .gemini/
+
+.DS_Store
+
